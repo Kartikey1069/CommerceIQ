@@ -1,4 +1,4 @@
-# 📊 E-Commerce Sales Analytics Dashboard
+# 📊 CommerceIQ — E-Commerce Sales & Customer Intelligence
 
 ![Python](https://img.shields.io/badge/python-3.9+-blue.svg)
 ![Streamlit](https://img.shields.io/badge/streamlit-1.28-red.svg)
@@ -81,8 +81,8 @@ This comprehensive analytics project demonstrates end-to-end data analysis skill
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/YOUR-USERNAME/ecommerce-sales-analytics.git
-cd ecommerce-sales-analytics
+git clone https://github.com/Kartikey1069/CommerceIQ.git
+cd CommerceIQ
 ```
 
 2. **Install dependencies**
@@ -132,7 +132,7 @@ Dashboard opens at: `http://localhost:8501` 🎉
 
 ## 📁 Project Structure
 ```
-ecommerce_analytics_project/
+CommerceIQ/
 ├── app.py                         # Streamlit dashboard
 ├── data/                          # Data files
 │   ├── raw_ecommerce_data.csv
@@ -223,11 +223,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👤 Author
 
-**Your Name**
+**Kartikey Thakur**
 
-- GitHub: [@YOUR-USERNAME](https://github.com/YOUR-USERNAME)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/your-profile)
-- Email: your.email@example.com
+- GitHub: [@Kartikey1069](https://github.com/Kartikey1069)
+- LinkedIn: [Your LinkedIn](https://www.linkedin.com/in/kartikey-thakur-79a44a28a)
+- Email: thakurkartikey07@gmail.com
 
 ---
 
@@ -244,5 +244,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 Give a ⭐️ if this project helped you!
 
 ---
-
-**Last Updated**: February 2026
